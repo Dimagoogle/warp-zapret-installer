@@ -1,0 +1,13 @@
+# Game launchers and account services. Keep gameplay traffic direct.
+steampowered.com
+steamcommunity.com
+steamstatic.com
+epicgames.com
+epicgames.dev
+riotgames.com
+riotcdn.net
+ea.com
+origin.com
+ubisoft.com
+ubi.com
+

@@ -1,0 +1,16 @@
+# Video, streaming and music
+youtube.com
+www.youtube.com
+youtu.be
+googlevideo.com
+ytimg.com
+yt3.ggpht.com
+twitch.tv
+twitchcdn.net
+spotify.com
+scdn.co
+soundcloud.com
+netflix.com
+nflxvideo.net
+vimeo.com
+

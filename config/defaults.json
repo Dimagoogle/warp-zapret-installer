@@ -1,0 +1,25 @@
+{
+  "defaultInstallRoot": "C:\\Zapret-WARP",
+  "zapret": {
+    "serviceName": "zapret",
+    "binaryRelativePath": "zapret\\winws2.exe",
+    "hostlistRelativePath": "lists\\zapret-hostlist.txt",
+    "luaRelativePaths": [
+      "zapret\\lua\\zapret-lib.lua",
+      "zapret\\lua\\zapret-antidpi.lua"
+    ],
+    "workingProfile": "winws2-hostlist-profile"
+  },
+  "warp": {
+    "cliRelativePath": "Cloudflare WARP\\warp-cli.exe",
+    "mode": "warp",
+    "protocol": "MASQUE",
+    "enforceRoutes": false,
+    "registration": "new-per-user"
+  },
+  "routing": {
+    "aiDefault": "zapret-first-direct-fallback",
+    "games": "direct",
+    "socialAndMedia": "zapret-hostlist"
+  }
+}

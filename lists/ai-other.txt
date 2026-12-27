@@ -1,0 +1,10 @@
+# Other AI services
+midjourney.com
+perplexity.ai
+x.ai
+grok.com
+huggingface.co
+hf.co
+github.com
+copilot.microsoft.com
+

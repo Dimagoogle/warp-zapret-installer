@@ -1,0 +1,8 @@
+# OpenAI / ChatGPT
+openai.com
+chatgpt.com
+chat.openai.com
+api.openai.com
+platform.openai.com
+cdn.openai.com
+

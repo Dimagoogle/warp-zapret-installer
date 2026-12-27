@@ -1,0 +1,6 @@
+# Anthropic / Claude
+anthropic.com
+claude.ai
+console.anthropic.com
+api.anthropic.com
+

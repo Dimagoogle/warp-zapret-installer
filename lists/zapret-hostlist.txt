@@ -1,0 +1,26 @@
+# Generated from the known working hostlist categories.
+# Update this file deliberately; one hostname per line.
+api.cloudflareclient.com
+cloudflareclient.com
+youtube.com
+www.youtube.com
+youtu.be
+googlevideo.com
+ytimg.com
+discord.com
+discordapp.com
+discord.gg
+discordapp.net
+instagram.com
+www.instagram.com
+cdninstagram.com
+facebook.com
+www.facebook.com
+fbcdn.net
+twitter.com
+x.com
+t.co
+twimg.com
+telegram.org
+web.telegram.org
+t.me
